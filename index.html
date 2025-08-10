@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meus projeto-QR codes </title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .project {
+      margin: 10px;
+      text-align: center;
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 220px;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+
+    .project:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    video {
+      width: 200px;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto;
+      background: #000;
+    }
+
+    .desc {
+      margin-top: 8px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+    <h1>Meus QR codes animados</h1>
+
+    <div class="intro">
+        <p>Bem-vindo ao meu portfólio!</p>
+        <p>Olá! Eu me chamo Ana Clara. Ainda estou aprendendo, mas adoro criar projetos simples e criativos usando HTML, CSS e JavaScript.
+Neste espaço, você pode conferir alguns exemplos animados de QR Codes que desenvolvi até agora.
+Espero que gostem!</p>
+       
+  <div class="container">
+    <div class="project" tabindex="0">
+        <video src="video/meio ambiente.mp4" autoplay loop muted playsinline></video>
+        <div class="desc">QR Code animado para trabalho escolar sobre meio ambiente</div>
+    </div>
+
+    <div class="project" tabindex="0">
+        <video src="video/Dia dos pais.mp4" autoplay loop muted playsinline></video>
+        <div class="desc">QR Code animado para dia dos pais</div>
+    </div>
+
+    <div class="project" tabindex="0">
+        <video src="video/Aniversario ysa.mp4" autoplay loop muted playsinline></video>
+        <div class="desc">QR Code animado para convite de aniversario</div>
+    </div>
+
+    <div class="project" tabindex="0">
+        <video src="video/código sísmico.mp4" autoplay loop muted playsinline></video>
+        <div class="desc">QR Code animado para trabalho escolar sobre vetores java</div>
+    </div>
+
+    <div class="project" tabindex="0">
+        <video src="video/cidade fatasma.mp4" autoplay loop muted playsinline></video>
+        <div class="desc">QR Code animado para trabalho escolar sobre vetores java</div>
+    </div>
+  </div>
+
+  <script>
+    const projects = document.querySelectorAll('.project');
+    projects.forEach(project => {
+      project.addEventListener('click', () => {
+        const desc = project.querySelector('.desc').textContent;
+        alert('Você clicou no projeto:\n' + desc);
+      });
+    });
+  </script>
+
+</body>
+</html>
